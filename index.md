@@ -8,7 +8,7 @@ excerpt: '<span style="color: #ffffff;">Embodied Intelligence | Algorithm Engine
 
 ## About Me
 
-I completed my Ph.D. at the Academy of Mathematics and Systems Science, Chinese Academy of Sciences. My research interests include machine learning and game theory. My current focus is on algorithms for embodied intelligence and algorithm engineering. I am also interested in work related to chip design. I currently work at Yinwang (Huawei's automotive BU).
+I studied statistics at Central South University as an undergraduate and completed my Ph.D. at the Academy of Mathematics and Systems Science, Chinese Academy of Sciences. I currently work at Yinwang (Huawei's automotive BU). My research interests include machine learning and game theory, with work on inverse methods for Stackelberg games, online identification of cost functions in generalized Nash games, and pruning for graph neural networks. My current focus is on algorithms for embodied intelligence and algorithm engineering, and I am also interested in chip design-related work.
 
 [Google Scholar](https://scholar.google.com/citations?user=sW4GTh0AAAAJ)
 
