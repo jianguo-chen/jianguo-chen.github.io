@@ -3,7 +3,7 @@ layout: single
 title: "Chen Jianguo"
 author_profile: true
 header: {overlay_color: "#263644"}
-excerpt: "Embodied Intelligence | Algorithm Engineering | Chip Design"
+excerpt: '<span style="color: #ffffff;">Embodied Intelligence | Algorithm Engineering | Chip Design</span>'
 ---
 
 ## About Me
