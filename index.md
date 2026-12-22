@@ -1,12 +1,10 @@
 ---
-layout: home
-title: Home
-list_title: Posts
+layout: single
+title: "Chen Jianguo"
+author_profile: true
+header: {overlay_color: "#263644"}
+excerpt: "This is a place to share a little about myself, my reading, and my thoughts."
 ---
-
-# Hello, I'm Chen Jianguo
-
-This is a place to share a little about myself, my reading, and my thoughts.
 
 ## About Me
 
