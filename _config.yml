@@ -1,4 +1,10 @@
-title: Chen Jianguo
-description: Personal information, reading reflections, and notes
-theme: minima
-lang: en
+title: "Chen Jianguo"
+description: "Personal information, reading reflections, and notes"
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+minimal_mistakes_skin: "air"
+locale: "en-US"
+url: "https://jianguo-chen.github.io"
+baseurl: ""
+plugins: [jekyll-include-cache, jekyll-feed, jekyll-sitemap]
+author: {name: "Chen Jianguo", links: [{label: "GitHub", icon: "fab fa-fw fa-github", url: "https://github.com/jianguo-chen"}]}
+footer: {links: [{label: "Theme license", url: "/licenses/minimal-mistakes.txt"}]}
