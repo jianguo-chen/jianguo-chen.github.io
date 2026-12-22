@@ -7,4 +7,4 @@ url: "https://jianguo-chen.github.io"
 baseurl: ""
 plugins: [jekyll-include-cache, jekyll-feed, jekyll-sitemap]
 author: {name: "Chen Jianguo", links: [{label: "GitHub", icon: "fab fa-fw fa-github", url: "https://github.com/jianguo-chen"}]}
-footer: {links: [{label: "Theme license", url: "/licenses/minimal-mistakes.txt"}]}
+footer: {links: [{label: "Theme license", url: "/licenses/minimal-mistakes.txt"}, {label: "Font Awesome Free license", url: "https://fontawesome.com/license/free"}]}
