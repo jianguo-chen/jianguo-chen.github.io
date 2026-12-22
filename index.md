@@ -1,17 +1,17 @@
 ---
 layout: home
-title: 首页
-list_title: 文章
+title: Home
+list_title: Posts
 ---
 
-# 你好，我是陈建国
+# Hello, I'm Chen Jianguo
 
-这里是展示个人信息、记录阅读感受和分享想法的地方。
+This is a place to share a little about myself, my reading, and my thoughts.
 
-## 关于我
+## About Me
 
-个人介绍待补充。
+More about me to come.
 
-## 阅读与分享
+## Reading & Sharing
 
-阅读感受和想分享的内容会在这里更新。
+I'll share reading notes and ideas here.
